@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-30T00:59:43.531Z",
+    "date": "2026-11-29T13:13:40.071Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -11,8 +11,13 @@
           "[data-testid=policy-card]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "ee309deb88d669981518925be91eabfcc17e3f94"
+        "snapshotId": "9b3b8a1ec5e66cf5809e63ad1620d8d9ed86f8be"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/legal/terms-of-use?lang=en'"
+      ]
+    }
   }
 }
