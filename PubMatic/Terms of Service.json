@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-10-30T12:49:35.452Z",
+    "date": "2026-11-29T13:13:23.988Z",
     "serviceName": "PubMatic",
     "sourceDocuments": [
       {
@@ -11,8 +11,13 @@
           ".main > .container"
         ],
         "mimeType": "text/html",
-        "snapshotId": "4c6092deb811fda2722773503b329202e6cf09d9"
+        "snapshotId": "d009d1413b6300addaeaee2afb484124b258abe3"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://pubmatic.com/legal/publisher-master-services-agreement/'"
+      ]
+    }
   }
 }
