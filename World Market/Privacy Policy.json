@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-10-04T01:08:21.106Z",
+    "date": "2026-11-29T01:14:37.685Z",
     "serviceName": "World Market",
     "sourceDocuments": [
       {
@@ -11,9 +11,12 @@
           "#privacy-policy"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "6578c15e60516e3dc8aa2d9159da863b1f1c9a69"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.worldmarket.com/category/customer-service/privacy-and-security.do'"
     ]
   }
 }
