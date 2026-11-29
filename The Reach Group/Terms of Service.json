@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-09-30T00:59:05.416Z",
+    "date": "2026-11-29T12:59:02.744Z",
     "serviceName": "The Reach Group",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://trg.de/en/general-terms-and-conditions-of-contract/'"
+      "[fetch] Fetch failed: Network system error CERT_HAS_EXPIRED occurred when trying to fetch 'https://trg.de/en/general-terms-and-conditions-of-contract/'"
     ]
   }
 }
