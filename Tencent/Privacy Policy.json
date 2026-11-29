@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-09T00:57:37.064Z",
+    "date": "2026-11-29T13:13:36.658Z",
     "serviceName": "Tencent",
     "sourceDocuments": [
       {
@@ -9,8 +9,13 @@
         "fetch": "https://www.tencent.com/en-us/privacy-policy.html",
         "select": ".page-content",
         "mimeType": "text/html",
-        "snapshotId": "d5d4b9ef874a264f2f9859594890cd253730cc8b"
+        "snapshotId": "86616b99acc3deb5be09075f305c3afc1f93f271"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://www.tencent.com/en-us/privacy-policy.html'"
+      ]
+    }
   }
 }
