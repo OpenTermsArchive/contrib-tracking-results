@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-30T00:58:32.030Z",
+    "date": "2026-11-29T13:13:35.430Z",
     "serviceName": "Tencent",
     "sourceDocuments": [
       {
@@ -9,8 +9,13 @@
         "fetch": "https://www.tencent.com/en-us/service-agreement.html",
         "select": ".page-content",
         "mimeType": "text/html",
-        "snapshotId": "22eae51d17a9c0d1d20e8583f5caaa350806af69"
+        "snapshotId": "6d26cba53c71d4599d7538247c123be3b86d1421"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://www.tencent.com/en-us/service-agreement.html'"
+      ]
+    }
   }
 }
