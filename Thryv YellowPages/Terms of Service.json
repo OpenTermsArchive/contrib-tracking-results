@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-29T01:10:42.649Z",
+    "date": "2026-11-29T12:59:33.845Z",
     "serviceName": "YellowPages",
     "sourceDocuments": [
       {
@@ -12,13 +12,8 @@
           ".mx-auto"
         ],
         "mimeType": "text/html",
-        "snapshotId": "dc6acc13e92a4070ff68cb20ca85dd5ee4712101"
+        "snapshotId": "ec1a5b1b510b74da59166a11c901d10b62f03ef9"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://corporate.thryv.com/terms-of-use/'"
-      ]
-    }
+    ]
   }
 }
