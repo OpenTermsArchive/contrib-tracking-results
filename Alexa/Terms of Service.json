@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-11-27T01:09:20.814Z",
+    "date": "2026-11-30T12:31:14.051Z",
     "serviceName": "Alexa",
     "sourceDocuments": [
       {
@@ -11,12 +11,9 @@
           "div.help-content"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "e46117046c582a75095ed11fca11bf0e48867d4d"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.amazon.com/gp/help/customer/display.html?nodeId=201809740'"
     ]
   }
 }
