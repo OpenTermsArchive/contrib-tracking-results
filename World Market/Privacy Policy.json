@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-11-29T01:14:37.685Z",
+    "date": "2026-11-30T13:13:10.470Z",
     "serviceName": "World Market",
     "sourceDocuments": [
       {
@@ -11,12 +11,14 @@
           "#privacy-policy"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "a540959841874c4c9dab8746efca69c19dd011e3"
       }
     ],
-    "reasons": [
-      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.worldmarket.com/category/customer-service/privacy-and-security.do'"
-    ]
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.worldmarket.com/category/customer-service/privacy-and-security.do'"
+      ]
+    }
   }
 }
