@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-30T00:34:32.690Z",
+    "date": "2026-12-01T12:34:12.203Z",
     "serviceName": "Better Stack",
     "sourceDocuments": [
       {
@@ -9,8 +9,11 @@
         "fetch": "https://betterstack.com/terms",
         "select": "section.container",
         "mimeType": "text/html",
-        "snapshotId": "05afaf298fdf3a1891ba52443ce61900e9effae7"
+        "snapshotId": "e66bd935cb95a56bc7a60c439f8dd1425e3da1b6"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"section.container\" has no match in the web page at 'https://betterstack.com/terms'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
