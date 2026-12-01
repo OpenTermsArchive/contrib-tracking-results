@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-23T12:45:30.784Z",
+    "date": "2026-12-01T00:50:43.362Z",
     "serviceName": "Lingualeo",
     "sourceDocuments": [
       {
@@ -13,9 +13,12 @@
         "remove": [
           ".wp-block-post-title"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "d5415b68c45a6ac576a4f29129c60375340231dd"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 400 when trying to fetch 'https://lingualeo.com/en/blog/privacy-policy-en/'"
     ]
   }
 }
