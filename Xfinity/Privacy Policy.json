@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-01T13:14:21.451Z",
+    "date": "2026-12-02T01:13:35.195Z",
     "serviceName": "Xfinity",
     "sourceDocuments": [
       {
@@ -14,12 +14,9 @@
           "[data-component=Accordion] button"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "7cf5a92d82c50e3583a0536d5b0e6828ceda300a"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Runtime.callFunctionOn timed out. Increase the 'protocolTimeout' setting in launch/connect calls for a higher timeout if needed."
     ]
   }
 }
