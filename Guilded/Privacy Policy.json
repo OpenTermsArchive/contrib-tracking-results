@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-30T00:42:09.857Z",
+    "date": "2026-12-02T13:18:13.968Z",
     "serviceName": "Guilded",
     "sourceDocuments": [
       {
@@ -12,8 +12,13 @@
           ".main-article-content .article-body"
         ],
         "mimeType": "text/html",
-        "snapshotId": "723958e372c2bf52886cf67b1a92e3f28495d249"
+        "snapshotId": "5e24be369109ee8be7baadcb4bc8ca8d96cb32ed"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 503 when trying to fetch 'https://support.guilded.gg/hc/en-us/articles/360039235054-Privacy'"
+      ]
+    }
   }
 }
