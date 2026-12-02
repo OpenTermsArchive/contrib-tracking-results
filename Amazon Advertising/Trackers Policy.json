@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-02T00:32:21.955Z",
+    "date": "2026-12-02T12:32:28.641Z",
     "serviceName": "Amazon Advertising",
     "sourceDocuments": [
       {
@@ -11,11 +11,8 @@
           ".help-content"
         ],
         "mimeType": "text/html",
-        "snapshotId": "45b6d615d52d29e074724094e1057f353be869e9"
+        "snapshotId": "1435d3196b9ed5b6771f2530feea93516cead749"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\".help-content\"]\" has no match in the web page at 'https://www.amazon.co.uk/gp/help/customer/display.html?ie=UTF8&nodeId=201890250&ref_=a20m_us_fnav_l_cook_gb'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
