@@ -1,19 +1,19 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-02T01:07:07.469Z",
+    "date": "2026-12-02T13:10:24.037Z",
     "serviceName": "Viber",
     "sourceDocuments": [
       {
         "id": "en-terms-viber-privacy-policy",
         "fetch": "https://www.viber.com/en/terms/viber-privacy-policy/",
         "select": ".post-115",
-        "mimeType": "text/html",
-        "snapshotId": "ebf9cc9154592e49a00f8329e9b585822116f0a9"
+        "mimeType": null,
+        "snapshotId": null
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \".post-115\" has no match in the web page at 'https://www.viber.com/en/terms/viber-privacy-policy/'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+      "[fetch] Fetch failed: Received an empty content when fetching 'https://www.viber.com/en/terms/viber-privacy-policy/'"
     ]
   }
 }
