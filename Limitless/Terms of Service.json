@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-30T00:45:44.261Z",
+    "date": "2026-12-02T00:49:16.042Z",
     "serviceName": "Limitless",
     "sourceDocuments": [
       {
@@ -10,9 +10,12 @@
         "select": [
           ".prose"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "585e232c78e227d4e0d6b1f884ba15d24016487e"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Network system error ENOTFOUND occurred when trying to fetch 'https://www.limitless.ai/terms'"
     ]
   }
 }
