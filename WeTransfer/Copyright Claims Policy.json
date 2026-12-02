@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-30T01:08:48.344Z",
+    "date": "2026-12-02T13:14:03.122Z",
     "serviceName": "WeTransfer",
     "sourceDocuments": [
       {
@@ -12,8 +12,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d35a4a4bf67498e6620ce93c3eaae958a0cac820"
+        "snapshotId": "e9b79d65840071be54097007d110fcd59213548f"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\".ui-legal__content\"]\" has no match in the web page at 'https://wetransfer.com/explore/legal/takedown'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
