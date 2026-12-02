@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-11-11T00:48:27.851Z",
+    "date": "2026-12-02T13:18:55.860Z",
     "serviceName": "Rakuten",
     "sourceDocuments": [
       {
@@ -12,12 +12,12 @@
           "#main-content .article-body"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "11b72c82f1cdea53f478d3d58e4ec1e255d51cf9"
+        "mimeType": null,
+        "snapshotId": null
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\"#main-content .article-title\",\"#main-content .article-body\"]\" has no match in the web page at 'https://fr.shopping.rakuten.com/newhelp/conditions-generales/'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://fr.shopping.rakuten.com/newhelp/conditions-generales/'"
     ]
   }
 }
