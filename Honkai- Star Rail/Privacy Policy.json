@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-01T00:47:30.543Z",
+    "date": "2026-12-02T01:15:57.826Z",
     "serviceName": "Honkai: Star Rail",
     "sourceDocuments": [
       {
@@ -21,7 +21,7 @@
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Runtime.callFunctionOn timed out. Increase the 'protocolTimeout' setting in launch/connect calls for a higher timeout if needed."
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://hsr.hoyoverse.com/en-us/company/privacy'"
     ]
   }
 }
