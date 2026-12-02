@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-02T00:47:47.801Z",
+    "date": "2026-12-02T12:49:22.155Z",
     "serviceName": "Instagram",
     "sourceDocuments": [
       {
@@ -24,8 +24,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d7f40a800ef166798b732c87515c4548f75b6744"
+        "snapshotId": "b3437c0c332bb54e59776fcb390fac8ac6973f62"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\"div[role=\\\"main\\\"]\"]\" has no match in the web page at 'https://help.instagram.com/477434105621119'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
