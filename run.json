@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-92dad2b0-532f-4af4-b6a8-d246f81a6683",
+  "runId": "ota-run-4390c139-1ce6-49cf-8e14-d53f853eb0b2",
   "collectionId": "contrib",
   "schedule": "0 6,18 * * *",
   "lastRun": {
-    "startDate": "2026-12-02T12:30:05.781Z",
-    "endDate": "2026-12-02T13:19:31.928Z",
+    "startDate": "2026-12-03T00:30:05.251Z",
+    "endDate": null,
     "engineVersion": "17.0.1",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "79e8a214430fefc1018423624d588477f9d035a6",
@@ -14,96 +14,17 @@
     "terms": 840
   },
   "tracked": {
-    "ok": 555,
-    "failed": 285
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 840,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Instagram",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "WeTransfer",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "WeTransfer",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "WeTransfer",
-        "termsType": "Law Enforcement Guidelines"
-      },
-      {
-        "serviceId": "WeTransfer",
-        "termsType": "Commercial Terms"
-      },
-      {
-        "serviceId": "WeTransfer",
-        "termsType": "Copyright Claims Policy"
-      },
-      {
-        "serviceId": "LibraryThing",
-        "termsType": "Terms of Service"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "Amazon Advertising",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Amazon Advertising",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Amazon Advertising",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "Honkai- Star Rail",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Thryv YellowPages",
-        "termsType": "Terms of Service"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Cdiscount",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "Honkai- Star Rail",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "Rakuten",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Rakuten",
-        "termsType": "Privacy Policy"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
-  "transientErrors": 2
+  "transientErrors": 0
 }
