@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-03T01:16:00.985Z",
+    "date": "2026-12-03T13:12:35.356Z",
     "serviceName": "Xfinity",
     "sourceDocuments": [
       {
@@ -14,14 +14,12 @@
           "[data-component=Accordion] button"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "a1cf44e8dbe64e81515a49bc45f9ec584fe1b270"
+        "mimeType": null,
+        "snapshotId": null
       }
     ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.xfinity.com/privacy/policy'"
-      ]
-    }
+    "reasons": [
+      "[fetch] Fetch failed: Runtime.callFunctionOn timed out. Increase the 'protocolTimeout' setting in launch/connect calls for a higher timeout if needed."
+    ]
   }
 }
