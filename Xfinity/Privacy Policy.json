@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-02T01:13:35.195Z",
+    "date": "2026-12-03T01:16:00.985Z",
     "serviceName": "Xfinity",
     "sourceDocuments": [
       {
@@ -15,8 +15,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "7cf5a92d82c50e3583a0536d5b0e6828ceda300a"
+        "snapshotId": "a1cf44e8dbe64e81515a49bc45f9ec584fe1b270"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.xfinity.com/privacy/policy'"
+      ]
+    }
   }
 }
