@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-02T13:18:20.526Z",
+    "date": "2026-12-03T00:48:28.173Z",
     "serviceName": "Myspace",
     "sourceDocuments": [
       {
@@ -10,13 +10,8 @@
         "select": "#nms_legal",
         "remove": "ol > *:not(li)",
         "mimeType": "text/html",
-        "snapshotId": "a9a631e5905e9b2f9cce4dda89d650ce0044eb58"
+        "snapshotId": "7b54f1e0a41b6a4866ec758994670a31c7d3a4c8"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://myspace.com/pages/terms'"
-      ]
-    }
+    ]
   }
 }
