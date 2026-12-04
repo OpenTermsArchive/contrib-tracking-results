@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-04T01:17:36.751Z",
+    "date": "2026-12-04T13:09:22.366Z",
     "serviceName": "Vodafone.ie",
     "sourceDocuments": [
       {
@@ -14,12 +14,9 @@
           ".breadcrumbs__component",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "12e8228b8d804e193792e9537e36c894f9c53a37"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 503 when trying to fetch 'https://n.vodafone.ie/privacy/cookie-policy.html'"
     ]
   }
 }
