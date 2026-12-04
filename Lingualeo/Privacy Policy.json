@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-04T01:13:44.919Z",
+    "date": "2026-12-04T12:48:29.068Z",
     "serviceName": "Lingualeo",
     "sourceDocuments": [
       {
@@ -18,7 +18,7 @@
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://lingualeo.com/en/blog/privacy-policy-en/'"
+      "[fetch] Fetch failed: Received HTTP code 400 when trying to fetch 'https://lingualeo.com/en/blog/privacy-policy-en/'"
     ]
   }
 }
