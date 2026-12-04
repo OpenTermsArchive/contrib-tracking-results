@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-04T01:17:36.136Z",
+    "date": "2026-12-04T13:19:43.042Z",
     "serviceName": "Twitter",
     "sourceDocuments": [
       {
@@ -13,8 +13,8 @@
             "endAfter": "[class*=\"rich-text-v\"]"
           }
         ],
-        "mimeType": "text/html",
-        "snapshotId": "e0fb85a8be85fbd3f9a16aafdc295738fb439dd5"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "en-rules-and-policies-violent-entities",
@@ -26,7 +26,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "39342191c4b13bae0bd2465ee6f3c3bcc948998b"
+        "snapshotId": "a5862c066d5e58184f040a1bf344b860540d4902"
       },
       {
         "id": "en-rules-and-policies-sexual-exploitation-policy",
@@ -50,7 +50,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "687cc23d20f176b5b7b738ec8eafcbdf90bfe5f8"
       },
       {
         "id": "en-rules-and-policies-hateful-conduct-policy",
@@ -62,7 +62,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "01d50e3c515398548d46fd74d75dc4a8e673936a"
       },
       {
         "id": "en-rules-and-policies-perpetrators-of-violent-attacks",
@@ -86,7 +86,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "e4abf98e991875d97839be4949820c7b1f60501e"
       },
       {
         "id": "en-rules-and-policies-media-policy",
@@ -97,8 +97,8 @@
             "endAfter": "[class*=\"rich-text-v\"]"
           }
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "f052d8cdae6bf9cb979ddcc3a88c0cd5a30a464c"
       },
       {
         "id": "en-rules-and-policies-regulated-goods-services",
@@ -158,7 +158,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "ebdd30dd779dadfaa421638c9b0296cb57b40c3a"
       },
       {
         "id": "en-rules-and-policies-twitter-impersonation-and-deceptive-identities-policy",
@@ -209,7 +209,7 @@
           "[class*=\"twtr-type--headline-md\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "f575c09a33d74b80abf91c830aabbf8e8b6ddd4c"
       },
       {
         "id": "en-rules-and-policies-enforcement-philosophy",
@@ -221,12 +221,12 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "03e275a9d679649ee4112cf27a45c17f3fe4fc8c"
+        "snapshotId": "19958cba952904d01e51be5af4707d6a55be6c52"
       }
     ],
     "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/twitter-rules'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/sexual-exploitation-policy'",
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/media-policy'",
       "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/regulated-goods-services'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/platform-manipulation'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/twitter-impersonation-and-deceptive-identities-policy'",
