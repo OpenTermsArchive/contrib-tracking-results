@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-22T13:04:59.875Z",
+    "date": "2026-12-04T01:17:36.554Z",
     "serviceName": "Vodafone.ie",
     "sourceDocuments": [
       {
@@ -15,9 +15,12 @@
           ".breadcrumbs__component",
           "img"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "0896137dc2b9122423d3f72431917a1ccdade002"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 503 when trying to fetch 'https://n.vodafone.ie/privacy/privacy-and-you.html'"
     ]
   }
 }
