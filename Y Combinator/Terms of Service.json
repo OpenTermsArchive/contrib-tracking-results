@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-30T01:10:53.365Z",
+    "date": "2026-12-04T01:11:35.934Z",
     "serviceName": "Y Combinator",
     "sourceDocuments": [
       {
@@ -11,9 +11,12 @@
           "startBefore": "#tou",
           "endBefore": "#trademarks"
         },
-        "mimeType": "text/html",
-        "snapshotId": "5a3af11ddf9731d2446e7799628e64d29eba18ed"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://www.ycombinator.com/legal/'"
     ]
   }
 }
