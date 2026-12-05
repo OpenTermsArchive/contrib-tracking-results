@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-05T01:14:31.816Z",
+    "date": "2026-12-05T13:16:46.444Z",
     "serviceName": "Twitter",
     "sourceDocuments": [
       {
@@ -26,7 +26,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "96edfbe40cb3e764d20653c69472da797f9e5a64"
       },
       {
         "id": "en-rules-and-policies-sexual-exploitation-policy",
@@ -50,7 +50,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "0724715b8c346bcebdd986937a522144600dbf42"
       },
       {
         "id": "en-rules-and-policies-hateful-conduct-policy",
@@ -74,7 +74,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "beaeb7865886d590133d5f6bd3686e0d134d285b"
+        "snapshotId": null
       },
       {
         "id": "en-rules-and-policies-glorifying-self-harm",
@@ -86,7 +86,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "128244da2e75bc88cd7cf33c7209b38057282b4a"
+        "snapshotId": "4644b81e00f4f3c83a947fffe0a2f1fbc598a7da"
       },
       {
         "id": "en-rules-and-policies-media-policy",
@@ -181,8 +181,8 @@
             "endAfter": "[class*=\"rich-text-v\"]"
           }
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "ba6454df6fa0b7be612cabb7f1a578fe8edcdd1f"
       },
       {
         "id": "en-rules-and-policies-twitter-trademark-policy",
@@ -209,7 +209,7 @@
           "[class*=\"twtr-type--headline-md\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "134db0b6890d37d4573f5906d0f594eb0050b8cc"
       },
       {
         "id": "en-rules-and-policies-enforcement-philosophy",
@@ -231,7 +231,6 @@
       "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/regulated-goods-services'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/platform-manipulation'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/twitter-impersonation-and-deceptive-identities-policy'",
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/manipulated-media'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/twitter-trademark-policy'"
     ]
   }
