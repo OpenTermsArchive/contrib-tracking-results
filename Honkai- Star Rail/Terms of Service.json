@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-04T13:15:40.429Z",
+    "date": "2026-12-05T00:43:40.608Z",
     "serviceName": "Honkai: Star Rail",
     "sourceDocuments": [
       {
@@ -17,13 +17,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ccec8204f35affd755af9e69a59a76ef9ee29009"
+        "snapshotId": "145159402bca7d99751af1a15f75005c8db1d9a0"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://hsr.hoyoverse.com/en-us/company/terms'"
-      ]
-    }
+    ]
   }
 }
