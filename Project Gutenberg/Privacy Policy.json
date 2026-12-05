@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-11-17T01:10:53.076Z",
+    "date": "2026-12-05T00:50:12.495Z",
     "serviceName": "Project Gutenberg",
     "sourceDocuments": [
       {
@@ -10,12 +10,9 @@
         "select": [
           ".page_content"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "754cd8dd5ee9bc55c23359b61d5e7f3aeaf6f5cd"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 503 when trying to fetch 'https://www.gutenberg.org/policy/privacy_policy.html'"
     ]
   }
 }
