@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-05T00:43:51.084Z",
+    "date": "2026-12-05T13:13:00.860Z",
     "serviceName": "Honkai: Star Rail",
     "sourceDocuments": [
       {
@@ -16,9 +16,12 @@
           ".footer-crm"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "76dc073fbcb3f8132008c2a55ba25ab597bd1257"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://hsr.hoyoverse.com/en-us/company/privacy'"
     ]
   }
 }
