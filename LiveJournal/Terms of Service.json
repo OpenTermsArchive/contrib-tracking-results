@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-28T00:46:10.900Z",
+    "date": "2026-12-05T01:11:00.674Z",
     "serviceName": "LiveJournal",
     "sourceDocuments": [
       {
@@ -9,8 +9,13 @@
         "fetch": "https://www.livejournal.com/legal/tos-en.bml",
         "select": ".s-main",
         "mimeType": "text/html",
-        "snapshotId": "169dc15150fefad8fb7244664bebf92195ba55f2"
+        "snapshotId": "cc45cc6d757194ba174345afd233d20634b7cd49"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.livejournal.com/legal/tos-en.bml'"
+      ]
+    }
   }
 }
