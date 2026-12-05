@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-04T12:44:12.434Z",
+    "date": "2026-12-05T00:43:14.105Z",
     "serviceName": "Guilded",
     "sourceDocuments": [
       {
@@ -11,12 +11,12 @@
           ".main-article-content .article-title",
           ".main-article-content .article-body"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "6b0f82e18a5c353221a35028b493a633888362cb"
+        "mimeType": null,
+        "snapshotId": null
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\".main-article-content .article-title\",\".main-article-content .article-body\"]\" has no match in the web page at 'https://support.guilded.gg/hc/en-us/articles/360052815873-Community-Guidelines'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+      "[fetch] Fetch failed: Network system error EPROTO occurred when trying to fetch 'https://support.guilded.gg/hc/en-us/articles/360052815873-Community-Guidelines'"
     ]
   }
 }
