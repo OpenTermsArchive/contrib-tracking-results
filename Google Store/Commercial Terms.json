@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-30T00:41:58.594Z",
+    "date": "2026-12-05T12:43:24.344Z",
     "serviceName": "Google Store",
     "sourceDocuments": [
       {
@@ -9,8 +9,11 @@
         "fetch": "https://store.google.com/intl/en_uk/about/device-terms/",
         "select": ".page-content",
         "mimeType": "text/html",
-        "snapshotId": "f1f8d1a0586997b44dee5200c144334d76bcaa8a"
+        "snapshotId": "c496e19582b652221d363479f69c49893f355bcd"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \".page-content\" has no match in the web page at 'https://store.google.com/intl/en_uk/about/device-terms/'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
