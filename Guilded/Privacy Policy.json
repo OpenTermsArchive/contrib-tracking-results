@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-04T12:44:25.668Z",
+    "date": "2026-12-05T00:43:14.285Z",
     "serviceName": "Guilded",
     "sourceDocuments": [
       {
@@ -11,12 +11,12 @@
           ".main-article-content .article-title",
           ".main-article-content .article-body"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "92c55888cec8bcc13016a6ff2b7969fb2c039e1e"
+        "mimeType": null,
+        "snapshotId": null
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\".main-article-content .article-title\",\".main-article-content .article-body\"]\" has no match in the web page at 'https://support.guilded.gg/hc/en-us/articles/360039235054-Privacy'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+      "[fetch] Fetch failed: Network system error EPROTO occurred when trying to fetch 'https://support.guilded.gg/hc/en-us/articles/360039235054-Privacy'"
     ]
   }
 }
