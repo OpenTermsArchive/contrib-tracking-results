@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-04T12:44:38.935Z",
+    "date": "2026-12-05T00:43:14.435Z",
     "serviceName": "Guilded",
     "sourceDocuments": [
       {
@@ -11,12 +11,12 @@
           ".main-article-content .article-title",
           ".main-article-content .article-body"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "6e14960fb6922e4b6d222c15de82191498c3f9ab"
+        "mimeType": null,
+        "snapshotId": null
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\".main-article-content .article-title\",\".main-article-content .article-body\"]\" has no match in the web page at 'https://support.guilded.gg/hc/en-us/articles/360039728313-Terms-of-Use'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+      "[fetch] Fetch failed: Network system error EPROTO occurred when trying to fetch 'https://support.guilded.gg/hc/en-us/articles/360039728313-Terms-of-Use'"
     ]
   }
 }
