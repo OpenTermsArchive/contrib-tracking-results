@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-29T12:50:26.986Z",
+    "date": "2026-12-06T13:10:21.050Z",
     "serviceName": "Quora",
     "sourceDocuments": [
       {
@@ -12,8 +12,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "77d773a12099d82c7cb2deb147ebaa3d4dff761f"
+        "snapshotId": "33be650fc3a5ee3ff861881333dc6c7fc21daad2"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.quora.com/about/tos'"
+      ]
+    }
   }
 }
