@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-06T13:11:43.298Z",
+    "date": "2026-12-07T01:02:55.514Z",
     "serviceName": "Twitter",
     "sourceDocuments": [
       {
@@ -17,12 +17,12 @@
           ".b24__wrapper",
           ".b17"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "24e5e3318f4c3084ec44f3698d578be143aba9fe"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/data-processing-legal-bases'"
+      "[extraction] Extract failed: The provided selector \"[\".aem-Grid\"]\" has no match in the web page at 'https://help.twitter.com/en/rules-and-policies/data-processing-legal-bases'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
