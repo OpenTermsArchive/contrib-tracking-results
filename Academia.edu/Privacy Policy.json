@@ -1,19 +1,16 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-06T13:08:42.178Z",
+    "date": "2026-12-07T00:30:13.190Z",
     "serviceName": "Academia.edu",
     "sourceDocuments": [
       {
         "id": "privacy",
         "fetch": "https://www.academia.edu/privacy",
         "select": "div.static-page-padded-content.no-reset",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "1a641edf420fc742a0dff030c3aca21e176c13d5"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.academia.edu/privacy'"
     ]
   }
 }
