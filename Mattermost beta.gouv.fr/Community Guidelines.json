@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-07T01:13:17.485Z",
+    "date": "2026-12-07T12:46:01.090Z",
     "serviceName": "Mattermost beta.gouv.fr",
     "sourceDocuments": [
       {
@@ -12,13 +12,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "382da701ddb6d54c40a3e75e8f357214283cdf24"
+        "snapshotId": "b52771b37c7c0292d03df5421fe00ef65cff21b8"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://pad.numerique.gouv.fr/s/SzOhdvBiJ'"
-      ]
-    }
+    ]
   }
 }
