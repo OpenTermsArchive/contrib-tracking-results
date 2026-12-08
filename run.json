@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-e1ac9125-2e82-4c98-930d-f948133d6e41",
+  "runId": "ota-run-4d973c5a-156e-4bcd-895f-e325a2c50a74",
   "collectionId": "contrib",
   "schedule": "0 6,18 * * *",
   "lastRun": {
-    "startDate": "2026-12-08T00:30:05.028Z",
-    "endDate": "2026-12-08T01:13:52.591Z",
+    "startDate": "2026-12-08T12:30:05.329Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "7e1b94e4ee800f348e9409cca3b08aa1b6413e2a",
@@ -14,60 +14,17 @@
     "terms": 840
   },
   "tracked": {
-    "ok": 561,
-    "failed": 279
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 840,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Bolt Drivers",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Arweave",
-        "termsType": "Privacy Policy"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "LibraryThing",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "LibraryThing",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Youtube Kids",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Youtube Kids",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "LibraryThing",
-        "termsType": "Community Guidelines"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Viber",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Trackers Policy"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
-  "transientErrors": 3
+  "transientErrors": 0
 }
