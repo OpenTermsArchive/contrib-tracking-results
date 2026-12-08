@@ -1,19 +1,16 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-01T01:13:13.507Z",
+    "date": "2026-12-08T01:09:16.918Z",
     "serviceName": "YouTube Kids",
     "sourceDocuments": [
       {
         "id": "t-privacynotice",
         "fetch": "https://kids.youtube.com/t/privacynotice",
         "select": "#yts-article",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "5514609144d8038db489e4ba254edbf689a2c867"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Network system error HPE_HEADER_OVERFLOW occurred when trying to fetch 'https://kids.youtube.com/t/privacynotice'"
     ]
   }
 }
