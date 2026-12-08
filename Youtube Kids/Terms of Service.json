@@ -1,19 +1,16 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-01T01:13:13.268Z",
+    "date": "2026-12-08T01:09:16.385Z",
     "serviceName": "YouTube Kids",
     "sourceDocuments": [
       {
         "id": "t-terms",
         "fetch": "https://kids.youtube.com/t/terms",
         "select": "#yts-article",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "17bba32c1f19696259cef363fa602a95ce9df9d1"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Network system error HPE_HEADER_OVERFLOW occurred when trying to fetch 'https://kids.youtube.com/t/terms'"
     ]
   }
 }
