@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-08T01:10:19.838Z",
+    "date": "2026-12-08T12:46:04.320Z",
     "serviceName": "LibraryThing",
     "sourceDocuments": [
       {
@@ -12,13 +12,8 @@
           "endBefore": "[name=terms]"
         },
         "mimeType": "text/html",
-        "snapshotId": "bbe0ea6249560ea61ef16a05c42ae8d57cd3f144"
+        "snapshotId": "0fd6ad70521dbc3bc9b58dc898a32925b27e6b72"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.librarything.com/privacy'"
-      ]
-    }
+    ]
   }
 }
