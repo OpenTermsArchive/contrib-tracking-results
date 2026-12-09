@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-09T01:04:35.984Z",
+    "date": "2026-12-09T13:07:54.470Z",
     "serviceName": "Viber",
     "sourceDocuments": [
       {
@@ -13,12 +13,12 @@
         "remove": [
           "a[href=\\#top]"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "30fc5e795beee9d5c7a9850efb6ea213fdd79734"
+        "mimeType": null,
+        "snapshotId": null
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\".post-116\"]\" has no match in the web page at 'https://www.viber.com/en/terms/cookies-and-tracking/'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+      "[fetch] Fetch failed: Received an empty content when fetching 'https://www.viber.com/en/terms/cookies-and-tracking/'"
     ]
   }
 }
