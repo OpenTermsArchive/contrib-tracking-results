@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-02T13:19:26.242Z",
+    "date": "2026-12-09T00:51:04.852Z",
     "serviceName": "Rakuten",
     "sourceDocuments": [
       {
@@ -9,12 +9,12 @@
         "fetch": "https://fr.shopping.rakuten.com/newhelp/vie-privee-et-cookies/",
         "select": "#post-2785",
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "cb43f4a78d62c6a6398f1d65ee50aa5063c6c8af"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://fr.shopping.rakuten.com/newhelp/vie-privee-et-cookies/'"
+      "[extraction] Extract failed: The provided selector \"#post-2785\" has no match in the web page at 'https://fr.shopping.rakuten.com/newhelp/vie-privee-et-cookies/'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
