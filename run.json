@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-3e5971ab-487a-43a7-b0ff-38522bda222b",
+  "runId": "ota-run-f4e18cfa-5800-4cf9-8399-f9f951927f28",
   "collectionId": "contrib",
   "schedule": "0 6,18 * * *",
   "lastRun": {
-    "startDate": "2026-12-09T00:30:05.223Z",
-    "endDate": "2026-12-09T01:13:25.842Z",
+    "startDate": "2026-12-09T12:30:06.057Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "7e1b94e4ee800f348e9409cca3b08aa1b6413e2a",
@@ -14,59 +14,17 @@
     "terms": 840
   },
   "tracked": {
-    "ok": 559,
-    "failed": 281
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 840,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "LibraryThing",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "Vodafone.ie",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Vodafone.ie",
-        "termsType": "Trackers Policy"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
-    "reasonChanges": [
-      {
-        "serviceId": "Rakuten",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Rakuten",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Twitter",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "Twitter",
-        "termsType": "Community Guidelines"
-      }
-    ]
+    "reasonChanges": []
   },
-  "transientErrors": 3
+  "transientErrors": 0
 }
