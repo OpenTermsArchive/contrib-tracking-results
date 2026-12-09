@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-09T01:10:03.555Z",
+    "date": "2026-12-09T12:52:22.044Z",
     "serviceName": "Qobuz",
     "sourceDocuments": [
       {
@@ -9,13 +9,8 @@
         "fetch": "https://www.qobuz.com/us-en/discover/legals/privacy",
         "select": "main",
         "mimeType": "text/html",
-        "snapshotId": "0c7be8e67dba8db5fec4c9c50c93e125218a0fbd"
+        "snapshotId": "4bab33516b03123a9e515b2dd6bfe2b6a5f2f5b1"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.qobuz.com/us-en/discover/legals/privacy'"
-      ]
-    }
+    ]
   }
 }
