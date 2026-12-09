@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-30T00:37:04.512Z",
+    "date": "2026-12-09T12:37:56.599Z",
     "serviceName": "Coolmath4Kids",
     "sourceDocuments": [
       {
@@ -11,8 +11,11 @@
           ".node"
         ],
         "mimeType": "text/html",
-        "snapshotId": "a07d54a0b7bb5e646c69e3ff86354b46f8c5b968"
+        "snapshotId": "8e7e202b9c8fb67053d3b58c0a2b0ca8bf050d1b"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\".node\"]\" has no match in the web page at 'https://www.coolmath4kids.com/privacy-policy'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
