@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-10T01:09:43.734Z",
+    "date": "2026-12-10T12:33:11.761Z",
     "serviceName": "ArtStation",
     "sourceDocuments": [
       {
@@ -12,13 +12,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a47381a34b19b544db0e459c14c1ffe34850fbaa"
+        "snapshotId": "278290f97d3122aef4e3e8aed318561b807beaf8"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.artstation.com/tos'"
-      ]
-    }
+    ]
   }
 }
