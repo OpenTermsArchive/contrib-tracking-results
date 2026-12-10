@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-30T00:40:26.347Z",
+    "date": "2026-12-10T01:10:20.270Z",
     "serviceName": "Gartner",
     "sourceDocuments": [
       {
@@ -9,8 +9,13 @@
         "fetch": "https://www.gartner.com/en/about/policies/privacy",
         "select": ".col-lg-9.col-md-9.col-sm-12.col-xs-12",
         "mimeType": "text/html",
-        "snapshotId": "f30b8de4c3d89b86bf61541f6ba4c8c75ef15385"
+        "snapshotId": "0c886e9a9e18310ce6ea412db8d6d1eb2026634f"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.gartner.com/en/about/policies/privacy'"
+      ]
+    }
   }
 }
