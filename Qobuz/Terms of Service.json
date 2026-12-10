@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-10T01:11:34.797Z",
+    "date": "2026-12-10T12:50:36.090Z",
     "serviceName": "Qobuz",
     "sourceDocuments": [
       {
@@ -9,13 +9,8 @@
         "fetch": "https://www.qobuz.com/us-en/legal/terms",
         "select": "#main",
         "mimeType": "text/html",
-        "snapshotId": "7bb15641a3d09521b70ae29599e5e81a98999ac1"
+        "snapshotId": "fc3849953db78b67cd727cee49704fed9e9310d9"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.qobuz.com/us-en/legal/terms'"
-      ]
-    }
+    ]
   }
 }
