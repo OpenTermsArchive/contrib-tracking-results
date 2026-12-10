@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-10T01:09:45.816Z",
+    "date": "2026-12-10T12:33:13.703Z",
     "serviceName": "ArtStation",
     "sourceDocuments": [
       {
@@ -12,13 +12,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "14e9310fec3afc00de6b44c1c882f15a3ceec998"
+        "snapshotId": "1569c1976b7f38c3dcad2d24d9cf618171692559"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.artstation.com/privacy'"
-      ]
-    }
+    ]
   }
 }
