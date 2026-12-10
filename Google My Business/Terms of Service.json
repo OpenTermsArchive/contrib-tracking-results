@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-09T13:13:09.082Z",
+    "date": "2026-12-10T00:44:14.463Z",
     "serviceName": "Google My Business",
     "sourceDocuments": [
       {
@@ -10,13 +10,8 @@
         "select": "section[class=article-container]",
         "remove": ".scClientFeedbackInlineFeedbacklinkroot",
         "mimeType": "text/html",
-        "snapshotId": "4bc476ad49395f0662e3b2b9c7dd14706252e615"
+        "snapshotId": "6e413cfbf5f584886c61d5670a421ef5ca0c3e48"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://support.google.com/business/answer/9292476?hl=en-GB'"
-      ]
-    }
+    ]
   }
 }
