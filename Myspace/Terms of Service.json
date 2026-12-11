@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-11T01:15:15.850Z",
+    "date": "2026-12-11T13:11:09.734Z",
     "serviceName": "Myspace",
     "sourceDocuments": [
       {
@@ -9,12 +9,14 @@
         "fetch": "https://myspace.com/pages/terms",
         "select": "#nms_legal",
         "remove": "ol > *:not(li)",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "e007113e089a36f9f654f6b53ed62458190b782e"
       }
     ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 503 when trying to fetch 'https://myspace.com/pages/terms'"
-    ]
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 503 when trying to fetch 'https://myspace.com/pages/terms'"
+      ]
+    }
   }
 }
