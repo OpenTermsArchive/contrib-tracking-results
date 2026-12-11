@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-11T01:15:16.031Z",
+    "date": "2026-12-11T13:11:18.619Z",
     "serviceName": "Myspace",
     "sourceDocuments": [
       {
@@ -9,12 +9,14 @@
         "fetch": "https://myspace.com/pages/eeaprivacy",
         "select": "#nms_legal",
         "remove": "ol > *:not(li)",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "cbeab6f8a7e851cefcf2558cd7fd21422fe1b2fe"
       }
     ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 503 when trying to fetch 'https://myspace.com/pages/eeaprivacy'"
-    ]
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 503 when trying to fetch 'https://myspace.com/pages/eeaprivacy'"
+      ]
+    }
   }
 }
