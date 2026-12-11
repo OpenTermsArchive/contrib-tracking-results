@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-10T12:33:21.052Z",
+    "date": "2026-12-11T01:13:07.210Z",
     "serviceName": "Arweave",
     "sourceDocuments": [
       {
@@ -10,9 +10,12 @@
         "select": [
           "#legal .my-6.mb-16:nth-of-type(1)"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "4eed17877c4af66c304574649bba2cb6b60b65f3"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.arweave.org/legal-policies'"
     ]
   }
 }
