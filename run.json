@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-d641614e-888b-4586-9cf5-96ef1d4c2239",
+  "runId": "ota-run-6fb2117c-faab-44c2-a843-40ba4cf7f484",
   "collectionId": "contrib",
   "schedule": "0 6,18 * * *",
   "lastRun": {
-    "startDate": "2026-12-11T12:30:05.708Z",
-    "endDate": "2026-12-11T13:14:11.867Z",
+    "startDate": "2026-12-12T00:30:05.255Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "7e1b94e4ee800f348e9409cca3b08aa1b6413e2a",
@@ -14,52 +14,17 @@
     "terms": 840
   },
   "tracked": {
-    "ok": 559,
-    "failed": 281
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 840,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Quora",
-        "termsType": "Privacy Policy"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "Arweave",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Arweave",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "Arweave",
-        "termsType": "Imprint"
-      },
-      {
-        "serviceId": "Quora",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Myspace",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Myspace",
-        "termsType": "Privacy Policy"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Twitter",
-        "termsType": "Community Guidelines"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
-  "transientErrors": 4
+  "transientErrors": 0
 }
