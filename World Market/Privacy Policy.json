@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-01T01:12:09.406Z",
+    "date": "2026-12-13T13:05:57.298Z",
     "serviceName": "World Market",
     "sourceDocuments": [
       {
@@ -11,9 +11,12 @@
           "#privacy-policy"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "1fe8998817b5b656c8a941991b8be277bd410e81"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://www.worldmarket.com/category/customer-service/privacy-and-security.do'"
     ]
   }
 }
