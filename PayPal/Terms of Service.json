@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-13T00:50:10.300Z",
+    "date": "2026-12-13T13:08:10.258Z",
     "serviceName": "PayPal",
     "sourceDocuments": [
       {
@@ -13,9 +13,12 @@
         "remove": [
           ".sub-header-wrapper"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "c6c8169f6f04a7b9220207a50a9aedc360fce493"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.paypal.com/cz/webapps/mpp/ua/useragreement-full?locale.x=en_CZ'"
     ]
   }
 }
