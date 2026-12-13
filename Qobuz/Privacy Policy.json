@@ -1,19 +1,16 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-12T13:08:32.038Z",
+    "date": "2026-12-13T00:50:53.605Z",
     "serviceName": "Qobuz",
     "sourceDocuments": [
       {
         "id": "us-en-discover-legals-privacy",
         "fetch": "https://www.qobuz.com/us-en/discover/legals/privacy",
         "select": "main",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "f45b7477de0a4db186e65743742d8b9ab82086da"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.qobuz.com/us-en/discover/legals/privacy'"
     ]
   }
 }
