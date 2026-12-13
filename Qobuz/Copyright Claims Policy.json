@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-12T13:08:35.041Z",
+    "date": "2026-12-13T00:50:55.089Z",
     "serviceName": "Qobuz",
     "sourceDocuments": [
       {
@@ -9,13 +9,8 @@
         "fetch": "https://www.qobuz.com/us-en/copyright-policy",
         "select": "#main",
         "mimeType": "text/html",
-        "snapshotId": "7d64f4a2e7ec3b471410f5ddecf214695ba475be"
+        "snapshotId": "fb912217fd7cfde4f6c94da1d4347bc12084fb76"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.qobuz.com/us-en/copyright-policy'"
-      ]
-    }
+    ]
   }
 }
