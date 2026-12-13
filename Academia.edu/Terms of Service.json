@@ -1,16 +1,19 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-13T00:30:17.728Z",
+    "date": "2026-12-13T13:06:44.313Z",
     "serviceName": "Academia.edu",
     "sourceDocuments": [
       {
         "id": "terms",
         "fetch": "https://www.academia.edu/terms",
         "select": "div.static-page-padded-content.no-reset",
-        "mimeType": "text/html",
-        "snapshotId": "721242c78771f7d94e65dd8d9581f84fefc004a6"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.academia.edu/terms'"
     ]
   }
 }
