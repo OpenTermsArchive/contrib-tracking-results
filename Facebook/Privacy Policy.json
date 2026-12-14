@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-14T01:09:10.006Z",
+    "date": "2026-12-14T12:39:57.589Z",
     "serviceName": "Facebook",
     "sourceDocuments": [
       {
@@ -21,13 +21,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f0401a918e851894fdfc22dbaf3b72b13ebe1068"
+        "snapshotId": "43b02aabc5d02059771891dcda1049ab7c00f1ac"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://fr-fr.facebook.com/privacy/explanation/'"
-      ]
-    }
+    ]
   }
 }
