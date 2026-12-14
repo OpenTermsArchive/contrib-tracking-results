@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-13T13:08:15.621Z",
+    "date": "2026-12-14T00:50:52.914Z",
     "serviceName": "Quora",
     "sourceDocuments": [
       {
@@ -12,13 +12,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5b24d43bc0af7366719a3267eaec8ba684014b61"
+        "snapshotId": "4f010ae73a41c738308c51f778aa83d6b2faa7d4"
       }
     ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.quora.com/about/tos'"
-      ]
-    }
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\"#mainContent\"]\" has no match in the web page at 'https://www.quora.com/about/tos'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+    ]
   }
 }
