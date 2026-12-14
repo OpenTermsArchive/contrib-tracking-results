@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-14T01:10:17.806Z",
+    "date": "2026-12-14T13:00:10.611Z",
     "serviceName": "Mailjet",
     "sourceDocuments": [
       {
@@ -13,12 +13,12 @@
             "startBefore": "h1"
           }
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "dad2d649618f7359687e9f449a08615dadbd9bb6"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.mailjet.com/legal/dpa/'"
+      "[extraction] Extract failed: The \"end\" selector has no match in document in: {\"endAfter\":\"main\",\"startBefore\":\"h1\"}"
     ]
   }
 }
