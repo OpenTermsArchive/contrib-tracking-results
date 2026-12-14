@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-13T13:08:16.368Z",
+    "date": "2026-12-14T00:50:55.036Z",
     "serviceName": "Quora",
     "sourceDocuments": [
       {
@@ -11,12 +11,9 @@
           "#mainContent"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "2700ddf567b3f9943443bf5b15be4bc79750f0e8"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.quora.com/about/privacy'"
     ]
   }
 }
