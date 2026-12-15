@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-15T01:23:09.860Z",
+    "date": "2026-12-15T13:22:51.035Z",
     "serviceName": "Twitter",
     "sourceDocuments": [
       {
@@ -13,8 +13,8 @@
             "endAfter": "[class*=\"rich-text-v\"]"
           }
         ],
-        "mimeType": "text/html",
-        "snapshotId": "10791ffdb3d013d9751bf406b299087edbf333ce"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "en-rules-and-policies-violent-entities",
@@ -25,8 +25,8 @@
             "endAfter": "[class*=\"rich-text-v\"]"
           }
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "c1491c17d6f88b768a7ff94681913ef3f1468699"
       },
       {
         "id": "en-rules-and-policies-sexual-exploitation-policy",
@@ -50,7 +50,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "358be15bc2128647763faceeb8f0f1912d3d67b2"
       },
       {
         "id": "en-rules-and-policies-hateful-conduct-policy",
@@ -62,7 +62,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "bbc9251019fa9cfa99d8326a0cb2edff448ab348"
+        "snapshotId": "c5b4801bc2313d258644a7dbf402a5eb8f62c1b7"
       },
       {
         "id": "en-rules-and-policies-perpetrators-of-violent-attacks",
@@ -86,7 +86,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "7c41f904b69caa23b8dbef9d165c3c6e876081fa"
+        "snapshotId": "b1d3ddf3c6d62367a3e06f6f6790ce0985114b9c"
       },
       {
         "id": "en-rules-and-policies-media-policy",
@@ -98,7 +98,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "06ed327af45c802dea68157be7473f3bf896a23e"
       },
       {
         "id": "en-rules-and-policies-regulated-goods-services",
@@ -122,7 +122,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "2026c62da8988a365130f7fccb096aa1fb08ef7f"
+        "snapshotId": "52f58b6b5203010b8b8febc4837e3b3568ab7789"
       },
       {
         "id": "en-rules-and-policies-intimate-media",
@@ -146,7 +146,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "46cb1aa7c546991cd2cb673998baa64c4a4c9070"
+        "snapshotId": null
       },
       {
         "id": "en-rules-and-policies-election-integrity-policy",
@@ -158,7 +158,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "cefd506cc4c6bffc5cc7a9f08d3253f5646ca885"
+        "snapshotId": "9dfeaaa6d1f47a41927d951b4f2c8179be7b68d0"
       },
       {
         "id": "en-rules-and-policies-twitter-impersonation-and-deceptive-identities-policy",
@@ -182,7 +182,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "775f99697da18d43cf6285e633f5a9d31a8c280e"
       },
       {
         "id": "en-rules-and-policies-twitter-trademark-policy",
@@ -194,7 +194,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "52b9423aa4eea1105598fac4693b03c29740985b"
+        "snapshotId": "8549bb3eac1317531858a7e66869c067ec639e7b"
       },
       {
         "id": "en-rules-and-policies-copyright-policy",
@@ -209,7 +209,7 @@
           "[class*=\"twtr-type--headline-md\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "51c97adc75f187235089d9b7d36e412876b278f8"
+        "snapshotId": null
       },
       {
         "id": "en-rules-and-policies-enforcement-philosophy",
@@ -221,11 +221,11 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "ace2d775c2c2064ba57b4c4d6ca3869e4c409d68"
+        "snapshotId": null
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/violent-entities'",
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/twitter-rules'",
       "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/regulated-goods-services'"
     ]
   }
