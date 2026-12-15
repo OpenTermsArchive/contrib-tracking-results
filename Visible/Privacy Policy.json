@@ -1,19 +1,19 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-14T01:13:25.761Z",
+    "date": "2026-12-15T13:12:09.264Z",
     "serviceName": "Visible",
     "sourceDocuments": [
       {
         "id": "legal-privacy",
         "fetch": "https://www.visible.com/legal/privacy",
         "select": "#privacypolicy",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "655e9a28b30ddbf32a8092ad315655ddf7e0d4a0"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.visible.com/legal/privacy'"
+      "[extraction] Extract failed: The provided selector \"#privacypolicy\" has no match in the web page at 'https://www.visible.com/legal/privacy'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
