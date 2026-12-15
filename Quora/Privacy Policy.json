@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-14T13:04:29.782Z",
+    "date": "2026-12-15T01:19:29.809Z",
     "serviceName": "Quora",
     "sourceDocuments": [
       {
@@ -12,11 +12,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "63ca0b8338912fd78e5550dfd15914dbe75973d9"
+        "snapshotId": "721cec540ebe17f17de1b337b185f3cf9fa0b489"
       }
     ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\"#mainContent\"]\" has no match in the web page at 'https://www.quora.com/about/privacy'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
-    ]
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.quora.com/about/privacy'"
+      ]
+    }
   }
 }
