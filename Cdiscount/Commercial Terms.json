@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-06T12:35:49.227Z",
+    "date": "2026-12-15T01:17:06.310Z",
     "serviceName": "Cdiscount",
     "sourceDocuments": [
       {
@@ -11,12 +11,12 @@
         "filter": [
           "recoverReplacementCharacters"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "9aea6a1213cfb73753680203d1d461ce18b2e636"
+        "mimeType": null,
+        "snapshotId": null
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \".acDes\" has no match in the web page at 'https://clients.cdiscount.com/simple/cgv.aspx'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://clients.cdiscount.com/simple/cgv.aspx'"
     ]
   }
 }
