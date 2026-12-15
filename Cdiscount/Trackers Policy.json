@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-03T13:13:27.964Z",
+    "date": "2026-12-15T01:17:42.926Z",
     "serviceName": "Cdiscount",
     "sourceDocuments": [
       {
@@ -9,12 +9,12 @@
         "fetch": "https://www.cdiscount.com/vie-privee-et-cookies.html",
         "select": "#scContent",
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "9662bfddc670966f80cc8af6fed41e609df1f60b"
+        "mimeType": null,
+        "snapshotId": null
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \"#scContent\" has no match in the web page at 'https://www.cdiscount.com/vie-privee-et-cookies.html'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.cdiscount.com/vie-privee-et-cookies.html'"
     ]
   }
 }
