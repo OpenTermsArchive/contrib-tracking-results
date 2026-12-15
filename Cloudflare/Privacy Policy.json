@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-30T00:36:01.534Z",
+    "date": "2026-12-15T00:38:12.668Z",
     "serviceName": "Cloudflare",
     "sourceDocuments": [
       {
@@ -11,8 +11,11 @@
           ".site-content"
         ],
         "mimeType": "text/html",
-        "snapshotId": "f2e8c49dc71c05614508dc88fe30c901d7d0f56d"
+        "snapshotId": "f64f2d11fe952b4814920d0a7656ddded885e76b"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\".site-content\"]\" has no match in the web page at 'https://www.cloudflare.com/privacypolicy/'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
