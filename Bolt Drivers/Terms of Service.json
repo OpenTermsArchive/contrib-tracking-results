@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-10T00:36:30.416Z",
+    "date": "2026-12-16T12:35:48.060Z",
     "serviceName": "Bolt Drivers",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 308 when trying to fetch 'https://bolt.eu/en/legal/ie/terms-for-drivers/'"
+      "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://bolt.eu/en/legal/ie/terms-for-drivers/'"
     ]
   }
 }
