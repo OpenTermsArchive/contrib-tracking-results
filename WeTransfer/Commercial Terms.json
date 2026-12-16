@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-16T01:23:30.883Z",
+    "date": "2026-12-16T13:15:26.276Z",
     "serviceName": "WeTransfer",
     "sourceDocuments": [
       {
@@ -11,12 +11,9 @@
           ".ui-legal__content"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "7d23c82974447b220978a39fa0e686c8913b4068"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://wetransfer.com/explore/legal/advertising'"
     ]
   }
 }
