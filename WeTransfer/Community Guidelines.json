@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-16T01:22:30.018Z",
+    "date": "2026-12-16T13:15:22.939Z",
     "serviceName": "WeTransfer",
     "sourceDocuments": [
       {
@@ -11,12 +11,9 @@
           ".ui-legal__content"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "3b1b09496d5c19411271d8a3fd1029c065323d22"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://wetransfer.com/explore/legal/content-moderation-policy'"
     ]
   }
 }
