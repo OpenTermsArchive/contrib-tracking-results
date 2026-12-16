@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-16T01:21:59.641Z",
+    "date": "2026-12-16T13:15:21.467Z",
     "serviceName": "WeTransfer",
     "sourceDocuments": [
       {
@@ -11,12 +11,9 @@
           ".ui-legal__content"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "d09cea123608f75e610177927187047ec0d40d58"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://wetransfer.com/explore/legal/privacy'"
     ]
   }
 }
