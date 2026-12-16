@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-03T01:07:17.805Z",
+    "date": "2026-12-16T01:23:00.376Z",
     "serviceName": "WeTransfer",
     "sourceDocuments": [
       {
@@ -11,9 +11,12 @@
           ".ui-legal__content"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "cf379c3961a4e4a0e5d9e7022d91970b9c4c49af"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://wetransfer.com/explore/legal/law-enforcement'"
     ]
   }
 }
