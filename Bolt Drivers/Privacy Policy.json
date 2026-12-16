@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-11-18T00:34:57.755Z",
+    "date": "2026-12-16T12:35:49.720Z",
     "serviceName": "Bolt Drivers",
     "sourceDocuments": [
       {
@@ -10,12 +10,9 @@
         "select": [
           "main"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "dbe24f60f7b363f215e7cc4671b6565942879b10"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 308 when trying to fetch 'https://bolt.eu/en/legal/ie/privacy-for-drivers/'"
     ]
   }
 }
