@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-15T00:39:57.230Z",
+    "date": "2026-12-16T12:38:39.049Z",
     "serviceName": "Daily Mail",
     "sourceDocuments": [
       {
@@ -12,11 +12,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6906afae1c160924e842f926b983fc967d12e933"
+        "snapshotId": "f7e0bacd12b753a923742b6ea6e8d30458f29d9e"
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\"div[itemprop=articleBody]\"]\" matches an empty content in the web page at 'https://www.dailymail.co.uk/home/article-7759273/Privacy-Cookies-Policy-Policy.html'"
+      "[extraction] Extract failed: The provided selector \"[\"div[itemprop=articleBody]\"]\" has no match in the web page at 'https://www.dailymail.co.uk/home/article-7759273/Privacy-Cookies-Policy-Policy.html'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
