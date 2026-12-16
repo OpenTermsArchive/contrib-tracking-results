@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-03T01:07:22.863Z",
+    "date": "2026-12-16T01:24:31.631Z",
     "serviceName": "WeTransfer",
     "sourceDocuments": [
       {
@@ -11,9 +11,12 @@
           ".ui-legal__content"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "938cb298b1bcccd0ea15335ea3cdc49e16b5a6d6"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://wetransfer.com/explore/legal/takedown'"
     ]
   }
 }
