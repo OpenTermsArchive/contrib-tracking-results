@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-1ec95f9c-3d69-4167-8037-5cab044a5bc6",
+  "runId": "ota-run-0753d853-e999-4a12-bb82-ecaebfafae11",
   "collectionId": "contrib",
   "schedule": "0 6,18 * * *",
   "lastRun": {
-    "startDate": "2026-12-16T12:30:05.473Z",
-    "endDate": "2026-12-16T13:22:56.614Z",
+    "startDate": "2026-12-17T00:30:05.367Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "7e1b94e4ee800f348e9409cca3b08aa1b6413e2a",
@@ -14,128 +14,17 @@
     "terms": 840
   },
   "tracked": {
-    "ok": 551,
-    "failed": 289
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 840,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Booking.com",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Booking.com",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Honkai- Star Rail",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Honkai- Star Rail",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Arweave",
-        "termsType": "Imprint"
-      },
-      {
-        "serviceId": "LibraryThing",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Thryv YellowPages",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Thryv YellowPages",
-        "termsType": "Terms of Service"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "Bolt",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Bolt Drivers",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Quora",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "WeTransfer",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "WeTransfer",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "WeTransfer",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "WeTransfer",
-        "termsType": "Law Enforcement Guidelines"
-      },
-      {
-        "serviceId": "WeTransfer",
-        "termsType": "Commercial Terms"
-      },
-      {
-        "serviceId": "WeTransfer",
-        "termsType": "Vulnerability Disclosure Policy"
-      },
-      {
-        "serviceId": "WeTransfer",
-        "termsType": "Copyright Claims Policy"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Bolt",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Bolt Drivers",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Daily Mail",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "Twitter",
-        "termsType": "Law Enforcement Guidelines"
-      },
-      {
-        "serviceId": "Twitter",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "Twitter",
-        "termsType": "Community Guidelines"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
-  "transientErrors": 2
+  "transientErrors": 0
 }
