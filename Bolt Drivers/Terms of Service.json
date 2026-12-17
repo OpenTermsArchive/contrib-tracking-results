@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-16T12:35:48.060Z",
+    "date": "2026-12-17T00:34:55.430Z",
     "serviceName": "Bolt Drivers",
     "sourceDocuments": [
       {
@@ -10,12 +10,9 @@
         "select": [
           "main"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "f19ac2919c178682bcccaa612bddf67169704b27"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://bolt.eu/en/legal/ie/terms-for-drivers/'"
     ]
   }
 }
