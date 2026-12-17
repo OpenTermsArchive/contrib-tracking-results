@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-28T00:39:49.378Z",
+    "date": "2026-12-17T13:11:05.196Z",
     "serviceName": "Flippa",
     "sourceDocuments": [
       {
@@ -14,8 +14,13 @@
           ".et_pb_fullwidth_menu"
         ],
         "mimeType": "text/html",
-        "snapshotId": "7fb51db225b86aa69d549ee7052794f9ecd5b034"
+        "snapshotId": "8d73314dccba0a3ce33f8786cd0f537577627735"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://flippa.com/terms-of-service/'"
+      ]
+    }
   }
 }
