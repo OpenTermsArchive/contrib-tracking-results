@@ -4,9 +4,9 @@
   "schedule": "0 6,18 * * *",
   "lastRun": {
     "startDate": "2026-12-17T00:30:05.367Z",
-    "endDate": null,
+    "endDate": "2026-12-17T01:15:19.379Z",
     "engineVersion": "17.0.2",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "7e1b94e4ee800f348e9409cca3b08aa1b6413e2a",
@@ -14,17 +14,96 @@
     "terms": 840
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 555,
+    "failed": 285
   },
   "coverage": {
-    "processed": 0,
+    "processed": 840,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [],
-    "recoveries": [],
-    "reasonChanges": []
+    "newFailures": [
+      {
+        "serviceId": "Dune",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Dune",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "sourcehut",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "sourcehut",
+        "termsType": "Privacy Policy"
+      }
+    ],
+    "recoveries": [
+      {
+        "serviceId": "Arweave",
+        "termsType": "Imprint"
+      },
+      {
+        "serviceId": "Bolt",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Bolt Drivers",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Booking.com",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Honkai- Star Rail",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Honkai- Star Rail",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Thryv YellowPages",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Thryv YellowPages",
+        "termsType": "Terms of Service"
+      }
+    ],
+    "reasonChanges": [
+      {
+        "serviceId": "Daily Mail",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Twitter",
+        "termsType": "Law Enforcement Guidelines"
+      },
+      {
+        "serviceId": "Twitter",
+        "termsType": "Trackers Policy"
+      },
+      {
+        "serviceId": "Twitter",
+        "termsType": "Community Guidelines"
+      },
+      {
+        "serviceId": "Viber",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Viber",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Viber",
+        "termsType": "Trackers Policy"
+      }
+    ]
   },
   "transientErrors": 0
 }
