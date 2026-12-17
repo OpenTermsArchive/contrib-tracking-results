@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-22T00:37:33.422Z",
+    "date": "2026-12-17T00:38:19.667Z",
     "serviceName": "Dune",
     "sourceDocuments": [
       {
@@ -12,8 +12,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "714996bc8cde067598a6e7f494b127b471bdee74"
+        "snapshotId": "70c470fc2fd40372d8f154cd874fc29f62f6da46"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\"main\"]\" has no match in the web page at 'https://dune.com/terms'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
