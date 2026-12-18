@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-30T01:00:37.319Z",
+    "date": "2026-12-18T01:01:53.957Z",
     "serviceName": "Twitter",
     "sourceDocuments": [
       {
@@ -23,8 +23,11 @@
           "removeEmptyLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "35790dafc764fec1c84e91c0c6b18540eed3dca4"
+        "snapshotId": "7cabd9556d46b0a3f45def689297241ae68fff33"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\"#twtr-main\"]\" has no match in the web page at 'https://twitter.com/en/privacy'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
