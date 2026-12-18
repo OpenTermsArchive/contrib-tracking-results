@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-30T01:00:36.381Z",
+    "date": "2026-12-18T01:01:53.148Z",
     "serviceName": "Twitter",
     "sourceDocuments": [
       {
@@ -15,8 +15,11 @@
           ".ct07__dropdown-wrapper"
         ],
         "mimeType": "text/html",
-        "snapshotId": "d64c7be283274549e55732e0e60c214b5cd43ecb"
+        "snapshotId": "ee0de32287edbfadceb3754ee4b769ea31af01e7"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\"#twtr-main\"]\" has no match in the web page at 'https://twitter.com/tos'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
