@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-18T01:13:14.247Z",
+    "date": "2026-12-18T12:48:49.616Z",
     "serviceName": "MSN",
     "sourceDocuments": [
       {
@@ -15,13 +15,8 @@
           "removeInvisibleText"
         ],
         "mimeType": "text/html",
-        "snapshotId": "7c5e7fde1fba91bd51ec26c5b6e0e9cd99a2d44b"
+        "snapshotId": "cb2845b64330a9f163b4ed13def6817664225531"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://privacy.microsoft.com/en-gb/privacystatement'"
-      ]
-    }
+    ]
   }
 }
