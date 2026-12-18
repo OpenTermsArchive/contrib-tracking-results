@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-09-30T01:13:44.651Z",
+    "date": "2026-12-18T12:48:46.895Z",
     "serviceName": "MouthShut",
     "sourceDocuments": [
       {
@@ -13,12 +13,12 @@
         "remove": [
           ".breadcrumb"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "89df7892071642b9761672b4d0e737843a7cc415"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.mouthshut.com/help/privacy.php'"
+      "[extraction] Extract failed: The provided selector \"[\".box-module\"]\" has no match in the web page at 'https://www.mouthshut.com/help/privacy.php'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
