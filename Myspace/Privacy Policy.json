@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-12T00:47:58.559Z",
+    "date": "2026-12-18T01:13:17.177Z",
     "serviceName": "Myspace",
     "sourceDocuments": [
       {
@@ -10,8 +10,13 @@
         "select": "#nms_legal",
         "remove": "ol > *:not(li)",
         "mimeType": "text/html",
-        "snapshotId": "2b26416bb45b9a4f110a56a99febcb8342109a55"
+        "snapshotId": "b72757a0de014cc975aea13b5c6119f64d816f4e"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://myspace.com/pages/eeaprivacy'"
+      ]
+    }
   }
 }
