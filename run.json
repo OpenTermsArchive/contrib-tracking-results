@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-21c1dc09-efd7-493e-b0ce-8595859214c7",
+  "runId": "ota-run-c15016ae-0335-417b-85c0-13fc30eea3b8",
   "collectionId": "contrib",
   "schedule": "0 6,18 * * *",
   "lastRun": {
-    "startDate": "2026-12-18T12:30:05.222Z",
-    "endDate": "2026-12-18T13:15:27.086Z",
+    "startDate": "2026-12-19T00:30:05.658Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "7e1b94e4ee800f348e9409cca3b08aa1b6413e2a",
@@ -14,64 +14,17 @@
     "terms": 840
   },
   "tracked": {
-    "ok": 554,
-    "failed": 286
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 840,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Booking.com",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Quora",
-        "termsType": "Privacy Policy"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "Booking.com",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "LibraryThing",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "Thryv YellowPages",
-        "termsType": "Terms of Service"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "MouthShut",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "MouthShut",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "Twitter",
-        "termsType": "Community Guidelines"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
-  "transientErrors": 3
+  "transientErrors": 0
 }
