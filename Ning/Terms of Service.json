@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-18T13:12:20.190Z",
+    "date": "2026-12-19T00:49:09.486Z",
     "serviceName": "Ning",
     "sourceDocuments": [
       {
@@ -11,11 +11,6 @@
         "mimeType": "text/html",
         "snapshotId": "92a70ea19671b9ef57ae118213c52346a79e8a3d"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://www.ning.com/termsofservice/'"
-      ]
-    }
+    ]
   }
 }
