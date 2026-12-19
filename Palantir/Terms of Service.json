@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-09T00:49:24.114Z",
+    "date": "2026-12-19T12:53:57.856Z",
     "serviceName": "Palantir",
     "sourceDocuments": [
       {
@@ -12,8 +12,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "645631f6764e13815b5d53f9bb5bf4fbd864c16a"
+        "snapshotId": "1494710e2b6233b91e6a0226982b18593ba44898"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\"main section\"]\" has no match in the web page at 'https://www.palantir.com/terms-and-conditions/'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
