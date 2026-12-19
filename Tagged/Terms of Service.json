@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-09-30T00:57:56.773Z",
+    "date": "2026-12-19T01:12:28.499Z",
     "serviceName": "Tagged",
     "sourceDocuments": [
       {
@@ -13,7 +13,7 @@
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'http://www.tagged.com/terms_of_service.html'"
+      "[fetch] Fetch failed: Received HTTP code 503 when trying to fetch 'http://www.tagged.com/terms_of_service.html'"
     ]
   }
 }
