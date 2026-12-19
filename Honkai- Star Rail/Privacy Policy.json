@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-17T00:44:03.374Z",
+    "date": "2026-12-19T12:46:49.418Z",
     "serviceName": "Honkai: Star Rail",
     "sourceDocuments": [
       {
@@ -16,9 +16,12 @@
           ".footer-crm"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "ff4731dbfb63a48505b4c926610568cb0aeec591"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Runtime.callFunctionOn timed out. Increase the 'protocolTimeout' setting in launch/connect calls for a higher timeout if needed."
     ]
   }
 }
