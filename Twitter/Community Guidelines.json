@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-20T01:32:35.034Z",
+    "date": "2026-12-20T13:14:20.848Z",
     "serviceName": "Twitter",
     "sourceDocuments": [
       {
@@ -26,7 +26,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "1316d3b08db46b0a50bb6bf9b38aa522496c537a"
+        "snapshotId": "f4eb2b9b1cac807b84c57627845ff81658b3770a"
       },
       {
         "id": "en-rules-and-policies-sexual-exploitation-policy",
@@ -62,7 +62,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "c709d79e642da652dde8bec002c12b59fd1cfdfd"
+        "snapshotId": "58f746452046d50650961f985030fa7c598ecb82"
       },
       {
         "id": "en-rules-and-policies-perpetrators-of-violent-attacks",
@@ -73,7 +73,7 @@
             "endAfter": "[class*=\"rich-text-v\"]"
           }
         ],
-        "mimeType": null,
+        "mimeType": "text/html",
         "snapshotId": null
       },
       {
@@ -86,7 +86,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "781a80ab04879ae1f57f2a43c40823ac5f5df9e5"
+        "snapshotId": "b0b2e2705fd54783df5447ea2a7fb95e0b19576e"
       },
       {
         "id": "en-rules-and-policies-media-policy",
@@ -209,7 +209,7 @@
           "[class*=\"twtr-type--headline-md\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "c38cf086f81cc37ee18cef940326eded2ea736ad"
+        "snapshotId": "c4b4f80e55a088052d749351f143c13ec1edf626"
       },
       {
         "id": "en-rules-and-policies-enforcement-philosophy",
@@ -221,13 +221,12 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "bd7f0cf57c340e331e5cde438abea4e65cd6383b"
+        "snapshotId": null
       }
     ],
     "reasons": [
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/twitter-rules'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/sexual-exploitation-policy'",
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/perpetrators-of-violent-attacks'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/media-policy'",
       "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/regulated-goods-services'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/platform-manipulation'",
