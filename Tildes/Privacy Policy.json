@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-10-20T13:01:07.011Z",
+    "date": "2026-12-20T01:30:34.040Z",
     "serviceName": "Tildes",
     "sourceDocuments": [
       {
@@ -17,6 +17,11 @@
         "mimeType": "text/html",
         "snapshotId": "b027f1c47d04c2ae0b04c5fe471123c3a5fec24f"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://docs.tildes.net/policies/privacy-policy'"
+      ]
+    }
   }
 }
