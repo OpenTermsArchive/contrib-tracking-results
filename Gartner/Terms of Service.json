@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-15T12:41:25.421Z",
+    "date": "2026-12-20T13:10:16.310Z",
     "serviceName": "Gartner",
     "sourceDocuments": [
       {
@@ -9,8 +9,13 @@
         "fetch": "https://www.gartner.com/en/about/policies/terms-of-use",
         "select": ".col-lg-9.col-md-9.col-sm-12.col-xs-12",
         "mimeType": "text/html",
-        "snapshotId": "43fb2eff1a77f42c983105d54057a1694a93f653"
+        "snapshotId": "ab11923f96eb0ed0415e429436d845f015287a08"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.gartner.com/en/about/policies/terms-of-use'"
+      ]
+    }
   }
 }
