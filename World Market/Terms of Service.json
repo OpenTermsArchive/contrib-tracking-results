@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-19T13:20:10.049Z",
+    "date": "2026-12-20T01:26:17.556Z",
     "serviceName": "World Market",
     "sourceDocuments": [
       {
@@ -9,12 +9,12 @@
         "fetch": "https://www.worldmarket.com/category/customer-service/terms-of-use.do",
         "select": ".helpdesk",
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "57f7178e6633354c944397d9768fe4c12dfdadc1"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.worldmarket.com/category/customer-service/terms-of-use.do'"
+      "[extraction] Extract failed: The provided selector \".helpdesk\" has no match in the web page at 'https://www.worldmarket.com/category/customer-service/terms-of-use.do'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
