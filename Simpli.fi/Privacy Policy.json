@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-20T01:05:42.792Z",
+    "date": "2026-12-20T12:54:10.636Z",
     "serviceName": "Simpli.fi",
     "sourceDocuments": [
       {
@@ -10,12 +10,12 @@
         "select": [
           ".default_template_content"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "786b637870f71fed9eaf09aed05c933a06e3693c"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 522 when trying to fetch 'https://simpli.fi/site-privacy-policy/'"
+      "[extraction] Extract failed: The provided selector \"[\".default_template_content\"]\" has no match in the web page at 'https://simpli.fi/site-privacy-policy/'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
