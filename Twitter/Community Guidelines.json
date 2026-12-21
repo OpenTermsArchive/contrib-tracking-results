@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-20T13:14:20.848Z",
+    "date": "2026-12-21T01:15:26.060Z",
     "serviceName": "Twitter",
     "sourceDocuments": [
       {
@@ -26,7 +26,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "f4eb2b9b1cac807b84c57627845ff81658b3770a"
+        "snapshotId": "44d33ba2dbdbf0903139e2004664ad1582c16982"
       },
       {
         "id": "en-rules-and-policies-sexual-exploitation-policy",
@@ -50,7 +50,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "416ed9f9714b6dc775afd095f69b57713057798c"
       },
       {
         "id": "en-rules-and-policies-hateful-conduct-policy",
@@ -62,7 +62,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "58f746452046d50650961f985030fa7c598ecb82"
+        "snapshotId": "ba94bef20edf752fd5f5fc7fab6e9215203b0176"
       },
       {
         "id": "en-rules-and-policies-perpetrators-of-violent-attacks",
@@ -86,7 +86,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "b0b2e2705fd54783df5447ea2a7fb95e0b19576e"
+        "snapshotId": null
       },
       {
         "id": "en-rules-and-policies-media-policy",
@@ -134,7 +134,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "ef1cbaa8b8e30dbab2d88f26bdd0b2f475fbfcde"
       },
       {
         "id": "en-rules-and-policies-platform-manipulation",
@@ -193,7 +193,7 @@
             "endAfter": "[class*=\"rich-text-v\"]"
           }
         ],
-        "mimeType": null,
+        "mimeType": "text/html",
         "snapshotId": null
       },
       {
@@ -209,7 +209,7 @@
           "[class*=\"twtr-type--headline-md\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "c4b4f80e55a088052d749351f143c13ec1edf626"
+        "snapshotId": "1d7dbe425c4dc4362b80365d1c6279efc4b1f282"
       },
       {
         "id": "en-rules-and-policies-enforcement-philosophy",
@@ -221,7 +221,7 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "6dbcadc0c73b85cdf52e5acec01f3914c4b03685"
       }
     ],
     "reasons": [
@@ -231,8 +231,7 @@
       "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/regulated-goods-services'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/platform-manipulation'",
       "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/twitter-impersonation-and-deceptive-identities-policy'",
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/manipulated-media'",
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/twitter-trademark-policy'"
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/manipulated-media'"
     ]
   }
 }
