@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-25T12:39:42.411Z",
+    "date": "2026-12-22T01:08:04.136Z",
     "serviceName": "Equifax",
     "sourceDocuments": [
       {
@@ -15,8 +15,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "090fdb1b2a71daa8eee351e27db1a74af2e88de5"
+        "snapshotId": "aac301a7bc6e845a5c9df5fbd61be23c29945bfa"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.equifax.com/terms/'"
+      ]
+    }
   }
 }
