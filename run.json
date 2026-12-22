@@ -1,85 +1,30 @@
 {
-  "runId": "ota-run-0499b779-5a87-434d-80b8-941d07642c0d",
+  "runId": "ota-run-10524249-1cef-410d-9118-a7a8b0e85269",
   "collectionId": "contrib",
   "schedule": "0 6,18 * * *",
   "lastRun": {
-    "startDate": "2026-12-22T00:30:05.185Z",
-    "endDate": "2026-12-22T01:11:48.796Z",
+    "startDate": "2026-12-22T12:30:05.683Z",
+    "endDate": null,
     "engineVersion": "17.1.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
-    "commit": "2e128a7ebc39088e9e86166b78dd8e77d5da335b",
+    "commit": "a44831a9f6edb8b920bd9e1668dbcf9621acc3f4",
     "services": 390,
     "terms": 840
   },
   "tracked": {
-    "ok": 553,
-    "failed": 287
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 840,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Quora",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "LibraryThing",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "Thryv YellowPages",
-        "termsType": "Terms of Service"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "ulster.ac.uk",
-        "termsType": "Trackers Policy"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Viber",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "Twitter",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "Twitter",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "vidguard.to",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "vidguard.to",
-        "termsType": "Copyright Claims Policy"
-      },
-      {
-        "serviceId": "VocabularySpellingCity",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "VocabularySpellingCity",
-        "termsType": "Terms of Service"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
-  "transientErrors": 1
+  "transientErrors": 0
 }
