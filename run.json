@@ -4,9 +4,9 @@
   "schedule": "0 6,18 * * *",
   "lastRun": {
     "startDate": "2026-12-22T00:30:05.185Z",
-    "endDate": null,
+    "endDate": "2026-12-22T01:11:48.796Z",
     "engineVersion": "17.1.0",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "2e128a7ebc39088e9e86166b78dd8e77d5da335b",
@@ -14,17 +14,72 @@
     "terms": 840
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 553,
+    "failed": 287
   },
   "coverage": {
-    "processed": 0,
+    "processed": 840,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [],
-    "recoveries": [],
-    "reasonChanges": []
+    "newFailures": [
+      {
+        "serviceId": "Quora",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "LibraryThing",
+        "termsType": "Community Guidelines"
+      },
+      {
+        "serviceId": "Thryv YellowPages",
+        "termsType": "Terms of Service"
+      }
+    ],
+    "recoveries": [
+      {
+        "serviceId": "ulster.ac.uk",
+        "termsType": "Trackers Policy"
+      }
+    ],
+    "reasonChanges": [
+      {
+        "serviceId": "Viber",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Viber",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Viber",
+        "termsType": "Trackers Policy"
+      },
+      {
+        "serviceId": "Twitter",
+        "termsType": "Trackers Policy"
+      },
+      {
+        "serviceId": "Twitter",
+        "termsType": "Community Guidelines"
+      },
+      {
+        "serviceId": "vidguard.to",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "vidguard.to",
+        "termsType": "Copyright Claims Policy"
+      },
+      {
+        "serviceId": "VocabularySpellingCity",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "VocabularySpellingCity",
+        "termsType": "Terms of Service"
+      }
+    ]
   },
-  "transientErrors": 0
+  "transientErrors": 1
 }
