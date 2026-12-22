@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-11-29T13:06:43.247Z",
+    "date": "2026-12-22T01:11:14.465Z",
     "serviceName": "vidguard.to",
     "sourceDocuments": [
       {
@@ -19,7 +19,7 @@
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://vidguard.to/terms'"
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://vidguard.to/terms'"
     ]
   }
 }
