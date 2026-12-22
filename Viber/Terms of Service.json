@@ -1,19 +1,19 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-21T13:07:49.669Z",
+    "date": "2026-12-22T01:01:33.711Z",
     "serviceName": "Viber",
     "sourceDocuments": [
       {
         "id": "en-terms-viber-terms-use",
         "fetch": "https://www.viber.com/en/terms/viber-terms-use/",
         "select": ".post-114",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "8ec13943b3fcdc035616a3bc2d99c70822b47628"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received an empty content when fetching 'https://www.viber.com/en/terms/viber-terms-use/'"
+      "[extraction] Extract failed: The provided selector \".post-114\" has no match in the web page at 'https://www.viber.com/en/terms/viber-terms-use/'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
