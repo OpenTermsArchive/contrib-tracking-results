@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-e1d9cad9-9efd-4083-aca4-4143da8b8ea7",
+  "runId": "ota-run-457bb6e2-7b46-4f34-8ea8-447b925a03fa",
   "collectionId": "contrib",
   "schedule": "0 6,18 * * *",
   "lastRun": {
-    "startDate": "2026-12-23T00:30:05.363Z",
-    "endDate": "2026-12-23T01:09:00.203Z",
+    "startDate": "2026-12-23T12:30:05.537Z",
+    "endDate": null,
     "engineVersion": "18.0.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "3a2d682514680d2343bd93cd042ede5daa4f5ba4",
@@ -14,64 +14,17 @@
     "terms": 840
   },
   "tracked": {
-    "ok": 555,
-    "failed": 285
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 840,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "LibraryThing",
-        "termsType": "Privacy Policy"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "Booking.com",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "ulster.ac.uk",
-        "termsType": "Trackers Policy"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Viber",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "Twitter",
-        "termsType": "Law Enforcement Guidelines"
-      },
-      {
-        "serviceId": "Twitter",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "Twitter",
-        "termsType": "Data Processor Agreement"
-      },
-      {
-        "serviceId": "Twitter",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "VocabularySpellingCity",
-        "termsType": "Terms of Service"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
-  "transientErrors": 1
+  "transientErrors": 0
 }
