@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-30T00:53:11.097Z",
+    "date": "2026-12-24T12:53:57.321Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -11,8 +11,11 @@
           ".mwp-page"
         ],
         "mimeType": "text/html",
-        "snapshotId": "f2a7cd40b5a6fde2263bfd4236c3999f614a470c"
+        "snapshotId": "424f7f10d891b7bc0acf763e17d72829dfb75558"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\".mwp-page\"]\" matches an empty content in the web page at 'https://www.snap.com/en-GB/privacy/privacy-policy'"
     ]
   }
 }
