@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-25T00:51:09.736Z",
+    "date": "2026-12-25T12:50:54.582Z",
     "serviceName": "Quora",
     "sourceDocuments": [
       {
@@ -12,11 +12,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d682cabddbad05a82c0ef6898a0a6ef97299445a"
+        "snapshotId": "e2fbbe5a7a6c65ee99b082dd3190087108ac0390"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\"#mainContent\"]\" has no match in the web page at 'https://www.quora.com/about/privacy'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
