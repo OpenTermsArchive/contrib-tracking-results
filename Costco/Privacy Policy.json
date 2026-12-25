@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-24T12:36:32.934Z",
+    "date": "2026-12-25T00:36:47.965Z",
     "serviceName": "Costco",
     "sourceDocuments": [
       {
@@ -14,12 +14,9 @@
           "removeConsentStateFromUrls"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "eb8eb2fa02d8faa5f4a33eea635c96b3a220fed7"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://www.costco.com/privacy-policy.html'"
     ]
   }
 }
