@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-25T13:10:47.255Z",
+    "date": "2026-12-26T00:32:55.948Z",
     "serviceName": "Amazon.com",
     "sourceDocuments": [
       {
@@ -14,12 +14,9 @@
           }
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "6b5a55b19cf2671434646ca59d2305d934d40183"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.amazon.com/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GX7NJQ4ZB8MHFRNJ'"
     ]
   }
 }
