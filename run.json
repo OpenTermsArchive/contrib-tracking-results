@@ -4,9 +4,9 @@
   "schedule": "0 6,18 * * *",
   "lastRun": {
     "startDate": "2026-12-26T00:30:05.758Z",
-    "endDate": null,
+    "endDate": "2026-12-26T01:16:15.886Z",
     "engineVersion": "18.0.0",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "3a2d682514680d2343bd93cd042ede5daa4f5ba4",
@@ -14,17 +14,72 @@
     "terms": 840
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 554,
+    "failed": 286
   },
   "coverage": {
-    "processed": 0,
+    "processed": 840,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [],
-    "recoveries": [],
-    "reasonChanges": []
+    "newFailures": [
+      {
+        "serviceId": "Amazon Advertising",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Amazon Advertising",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Amazon Advertising",
+        "termsType": "Trackers Policy"
+      },
+      {
+        "serviceId": "Booking.com",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Quora",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Quora",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "LibraryThing",
+        "termsType": "Terms of Service"
+      }
+    ],
+    "recoveries": [
+      {
+        "serviceId": "Amazon.com",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Booking.com",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "ulster.ac.uk",
+        "termsType": "Trackers Policy"
+      }
+    ],
+    "reasonChanges": [
+      {
+        "serviceId": "Viber",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Viber",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Viber",
+        "termsType": "Trackers Policy"
+      }
+    ]
   },
-  "transientErrors": 0
+  "transientErrors": 2
 }
