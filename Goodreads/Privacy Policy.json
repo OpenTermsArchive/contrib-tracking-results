@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-26T01:11:30.704Z",
+    "date": "2026-12-26T12:42:32.287Z",
     "serviceName": "Goodreads",
     "sourceDocuments": [
       {
@@ -9,13 +9,8 @@
         "fetch": "https://www.goodreads.com/about/privacy",
         "select": ".guidelines",
         "mimeType": "text/html",
-        "snapshotId": "8541c95ed59f16dd04dd1ba83480a369ea7052a3"
+        "snapshotId": "50d983d5742e298237cb3a2f61b6a43775980f58"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.goodreads.com/about/privacy'"
-      ]
-    }
+    ]
   }
 }
