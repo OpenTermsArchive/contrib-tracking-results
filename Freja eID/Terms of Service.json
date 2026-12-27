@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-26T13:08:26.743Z",
+    "date": "2026-12-27T00:41:21.795Z",
     "serviceName": "Freja eID",
     "sourceDocuments": [
       {
@@ -12,13 +12,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "422f31931f684174279f4e3d7cf6ffecda63d996"
+        "snapshotId": "4997d2d4fb9a5c65a62405897f44b1a7383a8c32"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://frejaeid.com/en/terms-and-conditions/'"
-      ]
-    }
+    ]
   }
 }
