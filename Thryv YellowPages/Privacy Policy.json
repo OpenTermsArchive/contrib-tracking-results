@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-27T13:12:52.366Z",
+    "date": "2026-12-28T00:58:46.902Z",
     "serviceName": "YellowPages",
     "sourceDocuments": [
       {
@@ -12,13 +12,8 @@
           ".mx-auto"
         ],
         "mimeType": "text/html",
-        "snapshotId": "8f1554ada5e6c382833495ae08f3ea9ba5c18069"
+        "snapshotId": "62a6fd1f5c6d083d65cc0e8c4ebbe81a5d48dbb9"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://corporate.thryv.com/privacy/'"
-      ]
-    }
+    ]
   }
 }
