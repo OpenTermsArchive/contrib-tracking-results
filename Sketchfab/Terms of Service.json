@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-27T13:12:30.607Z",
+    "date": "2026-12-28T00:53:30.281Z",
     "serviceName": "Sketchfab",
     "sourceDocuments": [
       {
@@ -13,12 +13,9 @@
         "remove": [
           "#toc"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "5ec24c42666e0f394ee500eaf6dfa8d4b0ae26cb"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://sketchfab.com/terms'"
     ]
   }
 }
