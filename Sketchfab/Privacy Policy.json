@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-27T13:12:40.824Z",
+    "date": "2026-12-28T00:53:30.786Z",
     "serviceName": "Sketchfab",
     "sourceDocuments": [
       {
@@ -13,12 +13,12 @@
         "remove": [
           "#toc"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "d39088ce054b836cb12d7f64f634c7931cbc847a"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 504 when trying to fetch 'https://sketchfab.com/privacy'"
+      "[extraction] Extract failed: The provided selector \"[\"#terms\"]\" has no match in the web page at 'https://sketchfab.com/privacy'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
