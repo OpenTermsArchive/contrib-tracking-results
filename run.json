@@ -4,9 +4,9 @@
   "schedule": "0 6,18 * * *",
   "lastRun": {
     "startDate": "2026-12-28T00:30:05.848Z",
-    "endDate": null,
+    "endDate": "2026-12-28T01:15:24.652Z",
     "engineVersion": "18.0.0",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "3a2d682514680d2343bd93cd042ede5daa4f5ba4",
@@ -14,17 +14,76 @@
     "terms": 840
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 561,
+    "failed": 279
   },
   "coverage": {
-    "processed": 0,
+    "processed": 840,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [],
-    "recoveries": [],
-    "reasonChanges": []
+    "newFailures": [
+      {
+        "serviceId": "Booking.com",
+        "termsType": "Terms of Service"
+      }
+    ],
+    "recoveries": [
+      {
+        "serviceId": "Daily Mail",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "LibraryThing",
+        "termsType": "Community Guidelines"
+      },
+      {
+        "serviceId": "Quora",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Sketchfab",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "ulster.ac.uk",
+        "termsType": "Trackers Policy"
+      },
+      {
+        "serviceId": "Glassdoor",
+        "termsType": "Community Guidelines"
+      }
+    ],
+    "reasonChanges": [
+      {
+        "serviceId": "Sketchfab",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Viber",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Viber",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Viber",
+        "termsType": "Trackers Policy"
+      },
+      {
+        "serviceId": "MouthShut",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "MouthShut",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Twitter",
+        "termsType": "Community Guidelines"
+      }
+    ]
   },
-  "transientErrors": 0
+  "transientErrors": 1
 }
