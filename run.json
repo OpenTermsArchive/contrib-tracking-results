@@ -4,9 +4,9 @@
   "schedule": "0 6,18 * * *",
   "lastRun": {
     "startDate": "2026-12-28T12:30:06.238Z",
-    "endDate": null,
+    "endDate": "2026-12-28T13:16:42.291Z",
     "engineVersion": "18.0.0",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "3a2d682514680d2343bd93cd042ede5daa4f5ba4",
@@ -14,17 +14,68 @@
     "terms": 840
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 554,
+    "failed": 286
   },
   "coverage": {
-    "processed": 0,
+    "processed": 840,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [],
-    "recoveries": [],
-    "reasonChanges": []
+    "newFailures": [
+      {
+        "serviceId": "Daily Mail",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Quora",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Quora",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Savetz Publishing",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Glassdoor",
+        "termsType": "Community Guidelines"
+      },
+      {
+        "serviceId": "LibraryThing",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "LibraryThing",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "LibraryThing",
+        "termsType": "Community Guidelines"
+      }
+    ],
+    "recoveries": [
+      {
+        "serviceId": "Booking.com",
+        "termsType": "Terms of Service"
+      }
+    ],
+    "reasonChanges": [
+      {
+        "serviceId": "Viber",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Viber",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Viber",
+        "termsType": "Trackers Policy"
+      }
+    ]
   },
-  "transientErrors": 0
+  "transientErrors": 3
 }
