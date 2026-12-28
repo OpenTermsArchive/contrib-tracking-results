@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-30T00:51:44.009Z",
+    "date": "2026-12-28T12:53:22.824Z",
     "serviceName": "Savetz Publishing",
     "sourceDocuments": [
       {
@@ -11,8 +11,11 @@
           ".box"
         ],
         "mimeType": "text/html",
-        "snapshotId": "de009c8ed9221f107d5cc71575d810866bbdb869"
+        "snapshotId": "d9dad66563a514b1792196be0163144adcd9bc4d"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\".box\"]\" has no match in the web page at 'https://www.savetzpublishing.com/privacy_policy.php'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
