@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-28T12:51:50.522Z",
+    "date": "2026-12-29T00:50:53.540Z",
     "serviceName": "Quora",
     "sourceDocuments": [
       {
@@ -12,11 +12,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b26468e5eb721df0b363c13749e109bab4e0181b"
+        "snapshotId": "9775f04932c8058e95c14e251f3450bd74439a96"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\"#mainContent\"]\" has no match in the web page at 'https://www.quora.com/about/tos'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
