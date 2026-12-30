@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-29T00:34:52.577Z",
+    "date": "2026-12-30T00:35:07.577Z",
     "serviceName": "Booking.com",
     "sourceDocuments": [
       {
@@ -17,11 +17,8 @@
           "removeLabelAndSidFromUrls"
         ],
         "mimeType": "text/html",
-        "snapshotId": "a4efec17e979af90638073a4ebf66f3d30ade4ba"
+        "snapshotId": "ba5f195c053dc6077a30ab3209ccbb30806d74c5"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\"[role=\\\"main\\\"]\"]\" has no match in the web page at 'https://www.booking.com/content/terms.en-gb.html'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
