@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-30T00:49:07.244Z",
+    "date": "2026-12-31T00:48:42.455Z",
     "serviceName": "Nextdoor",
     "sourceDocuments": [
       {
@@ -12,12 +12,12 @@
           "#articlecontent"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "a135e55a4a276e618e2b7271d3259dae90761cef"
+        "mimeType": null,
+        "snapshotId": null
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\".article-head\",\"#articlecontent\"]\" has no match in the web page at 'https://help.nextdoor.com/s/article/community-guidelines?language=en_GB'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+      "[fetch] Fetch failed: net::ERR_CERT_AUTHORITY_INVALID at https://help.nextdoor.com/s/article/community-guidelines?language=en_GB"
     ]
   }
 }
