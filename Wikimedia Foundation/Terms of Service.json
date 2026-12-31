@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-30T13:10:33.015Z",
+    "date": "2026-12-31T01:07:42.408Z",
     "serviceName": "Wikimedia Foundation",
     "sourceDocuments": [
       {
@@ -10,13 +10,8 @@
         "select": "#content",
         "remove": ".nmbox, #toc",
         "mimeType": "text/html",
-        "snapshotId": "461333ec9749f764aaf86b1ae2110992cb913358"
+        "snapshotId": "7e6b5350f2a4e3b406e5a140c978d1449af86ba7"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Terms_of_Use'"
-      ]
-    }
+    ]
   }
 }
