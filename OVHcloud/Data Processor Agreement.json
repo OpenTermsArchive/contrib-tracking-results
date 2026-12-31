@@ -1,18 +1,15 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-30T12:49:51.447Z",
+    "date": "2026-12-31T00:49:54.248Z",
     "serviceName": "OVHcloud",
     "sourceDocuments": [
       {
         "id": "support-termsofservice-Data Processing Agreement (ie)",
         "fetch": "https://www.ovh.ie/support/termsofservice/Data%20Processing%20Agreement%20(ie).pdf",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "application/pdf",
+        "snapshotId": "d5049c75f9b6d9c7f03ca2ad47777ad427059e66"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: maximum redirect reached when trying to fetch 'https://www.ovh.ie/support/termsofservice/Data%20Processing%20Agreement%20(ie).pdf'"
     ]
   }
 }
