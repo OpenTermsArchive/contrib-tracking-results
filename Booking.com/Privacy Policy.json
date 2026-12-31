@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-30T12:34:58.237Z",
+    "date": "2026-12-31T00:34:46.881Z",
     "serviceName": "Booking.com",
     "sourceDocuments": [
       {
@@ -18,8 +18,11 @@
           }
         ],
         "mimeType": "text/html",
-        "snapshotId": "81d640adc00b7419b2973a001f1cc6acf70f63b9"
+        "snapshotId": "9ba2f2ea0b1dc724a77292be2b5b6c5c5a778953"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"div.static_content\" has no match in the web page at 'https://www.booking.com/content/privacy.en-gb.html'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
