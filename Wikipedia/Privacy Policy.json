@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-30T13:10:33.820Z",
+    "date": "2026-12-31T01:07:43.193Z",
     "serviceName": "Wikipedia",
     "sourceDocuments": [
       {
@@ -19,13 +19,8 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "713232a6d800c74a58e05f8a4a1ebbeecfd345bf"
+        "snapshotId": "146f3283dab1f5c873e2df24d8168f134ccb8237"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Privacy_policy'"
-      ]
-    }
+    ]
   }
 }
