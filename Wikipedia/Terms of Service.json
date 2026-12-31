@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-30T13:10:34.573Z",
+    "date": "2026-12-31T01:07:43.747Z",
     "serviceName": "Wikipedia",
     "sourceDocuments": [
       {
@@ -16,13 +16,8 @@
           "#toc"
         ],
         "mimeType": "text/html",
-        "snapshotId": "5756bc302b0a55c9908cb6ea4346f534a6415f07"
+        "snapshotId": "7824cd1f4e5cbb0612d9f1430593aabfce752ac1"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Terms_of_Use'"
-      ]
-    }
+    ]
   }
 }
