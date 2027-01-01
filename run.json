@@ -4,9 +4,9 @@
   "schedule": "0 6,18 * * *",
   "lastRun": {
     "startDate": "2027-01-01T12:30:05.342Z",
-    "endDate": null,
+    "endDate": "2027-01-01T13:10:29.982Z",
     "engineVersion": "18.0.0",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "3a2d682514680d2343bd93cd042ede5daa4f5ba4",
@@ -14,17 +14,84 @@
     "terms": 840
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 550,
+    "failed": 290
   },
   "coverage": {
-    "processed": 0,
+    "processed": 840,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [],
-    "recoveries": [],
-    "reasonChanges": []
+    "newFailures": [
+      {
+        "serviceId": "Booking.com",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Quora",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Quora",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "LibraryThing",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "LibraryThing",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "LibraryThing",
+        "termsType": "Community Guidelines"
+      },
+      {
+        "serviceId": "Thryv YellowPages",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "ulster.ac.uk",
+        "termsType": "Trackers Policy"
+      }
+    ],
+    "recoveries": [
+      {
+        "serviceId": "Honkai- Star Rail",
+        "termsType": "Terms of Service"
+      }
+    ],
+    "reasonChanges": [
+      {
+        "serviceId": "Viber",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Viber",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Viber",
+        "termsType": "Trackers Policy"
+      },
+      {
+        "serviceId": "Twitter",
+        "termsType": "Law Enforcement Guidelines"
+      },
+      {
+        "serviceId": "Twitter",
+        "termsType": "Community Guidelines"
+      },
+      {
+        "serviceId": "VocabularySpellingCity",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "VocabularySpellingCity",
+        "termsType": "Terms of Service"
+      }
+    ]
   },
   "transientErrors": 0
 }
