@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-26T00:32:55.948Z",
+    "date": "2027-01-01T00:33:04.736Z",
     "serviceName": "Amazon.com",
     "sourceDocuments": [
       {
@@ -15,8 +15,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6b5a55b19cf2671434646ca59d2305d934d40183"
+        "snapshotId": "99a8806a37e42b9969a154f10f145e6fe7338c64"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The \"start\" selector has no match in document in: {\"startBefore\":\"h1\",\"endBefore\":\"#hmd-FeedbackBox\"}"
     ]
   }
 }
