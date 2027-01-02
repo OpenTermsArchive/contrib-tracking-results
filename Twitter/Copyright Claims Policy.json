@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-31T01:11:48.754Z",
+    "date": "2027-01-02T13:10:01.239Z",
     "serviceName": "Twitter",
     "sourceDocuments": [
       {
@@ -20,12 +20,12 @@
         "filter": [
           "removeScripts"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "ff0ee2874e3a3bd4899f0a6e0ee75dbccc4dbfaa"
+        "mimeType": null,
+        "snapshotId": null
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\".ct01__wrapper\"]\" has no match in the web page at 'https://help.twitter.com/en/rules-and-policies/copyright-policy'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.twitter.com/en/rules-and-policies/copyright-policy'"
     ]
   }
 }
