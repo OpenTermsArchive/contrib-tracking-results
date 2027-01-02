@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-5a467853-a9c7-4d43-a76f-2d0cad1bd59a",
+  "runId": "ota-run-08b783ec-c0e9-4529-8aa0-e475af0a9ead",
   "collectionId": "contrib",
   "schedule": "0 6,18 * * *",
   "lastRun": {
-    "startDate": "2027-01-02T00:30:05.392Z",
-    "endDate": "2027-01-02T01:13:27.699Z",
+    "startDate": "2027-01-02T12:30:05.729Z",
+    "endDate": null,
     "engineVersion": "18.0.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "3a2d682514680d2343bd93cd042ede5daa4f5ba4",
@@ -14,80 +14,17 @@
     "terms": 840
   },
   "tracked": {
-    "ok": 554,
-    "failed": 286
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 840,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Arweave",
-        "termsType": "Imprint"
-      },
-      {
-        "serviceId": "Booking.com",
-        "termsType": "Privacy Policy"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "Booking.com",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Thryv YellowPages",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Thryv YellowPages",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "ulster.ac.uk",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "LibraryThing",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "LibraryThing",
-        "termsType": "Community Guidelines"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Viber",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Viber",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "VocabularySpellingCity",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "VocabularySpellingCity",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Twitter",
-        "termsType": "Law Enforcement Guidelines"
-      },
-      {
-        "serviceId": "Twitter",
-        "termsType": "Community Guidelines"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
-  "transientErrors": 2
+  "transientErrors": 0
 }
