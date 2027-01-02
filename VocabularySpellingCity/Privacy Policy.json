@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2027-01-01T13:10:26.898Z",
+    "date": "2027-01-02T01:04:29.535Z",
     "serviceName": "VocabularySpellingCity",
     "sourceDocuments": [
       {
@@ -10,12 +10,12 @@
         "select": [
           "#wp-main"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "2277a7d125e01d081a7dba8e81b8ae6f336ae98d"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.spellingcity.com/privacy-policy.html'"
+      "[extraction] Extract failed: The provided selector \"[\"#wp-main\"]\" has no match in the web page at 'https://www.spellingcity.com/privacy-policy.html'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
