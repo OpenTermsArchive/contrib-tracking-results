@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2027-01-02T01:02:15.831Z",
+    "date": "2027-01-02T13:10:31.957Z",
     "serviceName": "ulster.ac.uk",
     "sourceDocuments": [
       {
@@ -9,8 +9,13 @@
         "fetch": "https://www.ulster.ac.uk/cookies",
         "select": "[role=main]",
         "mimeType": "text/html",
-        "snapshotId": "974f59d389349cbfeca0a8527b0d7ddf268dda90"
+        "snapshotId": "140b33e89bca6af9268701bbc84db49bc2fc87c7"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.ulster.ac.uk/cookies'"
+      ]
+    }
   }
 }
